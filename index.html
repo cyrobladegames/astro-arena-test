@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VoxelCraft</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Courier New, monospace;
+}
+
+body{
+background:#1b1b1b;
+color:white;
+}
+
+header{
+background:#3b7d2a;
+padding:20px;
+text-align:center;
+border-bottom:5px solid #29561e;
+}
+
+header h1{
+font-size:42px;
+text-shadow:4px 4px black;
+}
+
+nav{
+background:#2d2d2d;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:10px;
+gap:12px;
+}
+
+nav a{
+background:#555;
+padding:12px 18px;
+text-decoration:none;
+color:white;
+border:3px solid #888;
+transition:.2s;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#6ecb63;
+transform:translateY(-2px);
+}
+
+.hero{
+padding:60px;
+text-align:center;
+background:linear-gradient(#5ba44c,#376b2f);
+}
+
+.hero h2{
+font-size:45px;
+margin-bottom:20px;
+text-shadow:3px 3px black;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.download{
+display:inline-block;
+background:#f4b400;
+padding:18px 40px;
+font-size:22px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+border:4px solid #b37d00;
+}
+
+.download:hover{
+background:#ffd54f;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:#303030;
+border:4px solid #555;
+padding:25px;
+text-align:center;
+transition:.2s;
+}
+
+.card:hover{
+transform:scale(1.04);
+border-color:#76ff6b;
+}
+
+.card h3{
+margin-top:10px;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.icon{
+font-size:60px;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:25px;
+margin-top:30px;
+color:#888;
+}
+
+button{
+background:#666;
+color:white;
+padding:10px 20px;
+border:none;
+cursor:pointer;
+margin-top:15px;
+font-size:16px;
+}
+
+button:hover{
+background:#888;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>🧱 VOXELCRAFT</h1>
+<p>The Ultimate Block Adventure</p>
+
+</header>
+
+<nav>
+
+<a href="#">🏠 Home</a>
+<a href="#">🧱 Blocks</a>
+<a href="#">📖 Story</a>
+<a href="#">⬇ Installer</a>
+<a href="#">📰 News</a>
+<a href="#">🖼 Gallery</a>
+<a href="#">📜 Changelog</a>
+<a href="#">👥 Community</a>
+<a href="#">❓ FAQ</a>
+<a href="#">⚙ Settings</a>
+
+</nav>
+
+<section class="hero">
+
+<h2>Build Anything.</h2>
+
+<p>
+Explore endless worlds made entirely of blocks.
+Mine. Build. Survive.
+</p>
+
+<a class="download" href="#">
+⬇ DOWNLOAD INSTALLER
+</a>
+
+</section>
+
+<section class="grid">
+
+<div class="card">
+<div class="icon">🧱</div>
+<h3>Blocks</h3>
+<p>Browse every block currently in the game.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<div class="icon">📖</div>
+<h3>Story</h3>
+<p>Learn the history of the VoxelCraft universe.</p>
+<button>Read</button>
+</div>
+
+<div class="card">
+<div class="icon">⬇</div>
+<h3>Installer</h3>
+<p>Download the latest launcher.</p>
+<button>Download</button>
+</div>
+
+<div class="card">
+<div class="icon">⚔</div>
+<h3>Mobs</h3>
+<p>Meet enemies and friendly creatures.</p>
+<button>View</button>
+</div>
+
+<div class="card">
+<div class="icon">🌎</div>
+<h3>Biomes</h3>
+<p>Discover forests, deserts, caves and more.</p>
+<button>Explore</button>
+</div>
+
+<div class="card">
+<div class="icon">📰</div>
+<h3>Latest News</h3>
+<p>Read development updates.</p>
+<button>News</button>
+</div>
+
+<div class="card">
+<div class="icon">🎮</div>
+<h3>How to Play</h3>
+<p>New player guide.</p>
+<button>Guide</button>
+</div>
+
+<div class="card">
+<div class="icon">🖼</div>
+<h3>Gallery</h3>
+<p>View screenshots from players.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<div class="icon">📜</div>
+<h3>Patch Notes</h3>
+<p>See every game update.</p>
+<button>Read</button>
+</div>
+
+<div class="card">
+<div class="icon">🏆</div>
+<h3>Achievements</h3>
+<p>Unlock rare rewards.</p>
+<button>View</button>
+</div>
+
+<div class="card">
+<div class="icon">⚙</div>
+<h3>Settings</h3>
+<p>Customize your website experience.</p>
+<button>Open</button>
+</div>
+
+<div class="card">
+<div class="icon">❓</div>
+<h3>FAQ</h3>
+<p>Frequently asked questions.</p>
+<button>Help</button>
+</div>
+
+</section>
+
+<footer>
+
+VoxelCraft © 2026
+
+</footer>
+
+</body>
+</html>
